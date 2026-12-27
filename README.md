@@ -6,6 +6,8 @@ A short film and an interactive site about how AI got here, from 1950 to today. 
 
 ![The closing scene of the film: "Can machines think?" next to a glass question mark](docs/cover.jpg)
 Live:https://firstquestion.vercel.app/
+
+
 In 1950 Alan Turing asked whether machines can think. I wanted to tell what happened after that question in a way you can watch first and then try with your own hands. So the project has two parts:
 
 1. **The film.** Three and a half minutes, narrated, with an original score. It is not a video file: every scene is drawn in real time with WebGL, and photographs and models break into particles to become the next scene.
